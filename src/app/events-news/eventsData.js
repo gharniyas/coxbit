@@ -4,7 +4,7 @@ export const featuredEvents = [
     date: "19 December 2026",
     title: "Agri PitchFest 3.0 – Category I: Solve the Problem",
     images: [
-      "/events&training/Agri PitchFest 3.0 category 1 final flyer.jpg.jpeg",
+      "/events&training/Agri PitchFest 3.0 solve the problem category I.jpg.jpeg",
     ],
     registerLink: "https://tinyurl.com/4nsfnphe",
     content: `
