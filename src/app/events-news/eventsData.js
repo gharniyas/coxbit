@@ -66,7 +66,7 @@ export const featuredEvents = [
       "/events&training/FINAL-DESIGN.pdf (1).jpg.jpeg",
       "/events&training/inclicomics-upcoming event.jpeg",
     ],
-    registerLink: "https://tinyurl.com/3b2ftya7",
+    registerLink: "https://forms.gle/gqeEYE14THGbFofq9",
     qrImage: "/events&training/tinyurl_qr_code.jpeg",
     content: `
       <p>A Collaborative Workshop by the Centre of Excellence in Biotechnology (COXBIT), Tamil Nadu Agricultural University (TNAU), and Insilicomics Research Pvt. Ltd. &mdash; a 3-day hands-on workshop titled &ldquo;Metabolomics to Drug Discovery: From Bench to Bioinformatics &ndash; Discover, Dock &amp; Simulate&rdquo;.</p>
@@ -102,7 +102,7 @@ export const featuredEvents = [
         <li>Expert guidance and opportunities for research collaboration and networking</li>
       </ul>
       <h3>Registration</h3>
-      <p>Registration link: <a href="https://tinyurl.com/3b2ftya7" target="_blank" rel="noopener noreferrer" class="text-[#6b4226] underline">https://tinyurl.com/3b2ftya7</a></p>
+      <p>Registration link: <a href="https://forms.gle/gqeEYE14THGbFofq9" target="_blank" rel="noopener noreferrer" class="text-[#6b4226] underline">https://forms.gle/gqeEYE14THGbFofq9</a></p>
       <p>Contact: 7010816481 | 9487582156 | 9488141034<br />Email: coebiotech@tnau.ac.in<br />Web: coxbit.org | insilicomics.in</p>
     `,
   },
