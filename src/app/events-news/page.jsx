@@ -6,6 +6,78 @@ import Marquee from "react-fast-marquee";
 import { events, featuredEvents } from "./eventsData";
 import { normalizeEvent } from "./eventsApi";
 
+function UpcomingRow({ event, striped = false, isSub = false }) {
+  const rowClass = isSub
+    ? "bg-amber-50/70 text-sm"
+    : striped
+    ? "bg-amber-50/40"
+    : "bg-white";
+
+  return (
+    <tr className={rowClass}>
+      <td
+        className={`border border-gray-200 py-3 font-semibold text-gray-700 ${
+          isSub ? "pl-10 pr-4" : "px-4"
+        }`}
+      >
+        {isSub && (
+          <span className="text-[#c89b3c] mr-2" aria-hidden="true">
+            &#8627;
+          </span>
+        )}
+        <Link
+          href={`/events-news/${event.slug}`}
+          className="text-[#6b4226] hover:text-[#8a6a1f] hover:underline"
+        >
+          {event.title}
+        </Link>
+      </td>
+      <td className="border border-gray-200 px-4 py-3 font-semibold text-gray-700 whitespace-nowrap">
+        {event.date}
+      </td>
+      <td className="border border-gray-200 px-4 py-3">
+        <div className="flex items-center gap-3">
+          {event.registerLink ? (
+            <a
+              href={event.registerLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block bg-[#c89b3c] hover:bg-[#b3872e] text-[#6b4226] font-semibold px-4 py-1.5 rounded-sm text-sm whitespace-nowrap transition-colors duration-200"
+            >
+              Register
+            </a>
+          ) : (
+            isSub && (
+              <span className="text-xs font-semibold text-gray-500">
+                On-site registration
+              </span>
+            )
+          )}
+          {event.qrImage && (
+            <div className="text-center shrink-0">
+              <Image
+                src={event.qrImage}
+                alt={`QR code to register for ${event.title}`}
+                width={48}
+                height={48}
+                className="border border-gray-200 rounded-sm"
+              />
+            </div>
+          )}
+        </div>
+      </td>
+      <td className="border border-gray-200 px-4 py-3 text-center">
+        <Link
+          href={`/events-news/${event.slug}`}
+          className="inline-block text-sm font-semibold text-[#6b4226] hover:text-[#8a6a1f] hover:underline"
+        >
+          View Details &rarr;
+        </Link>
+      </td>
+    </tr>
+  );
+}
+
 export default function EventsNews() {
   const staticHighlightImages = [
     "/2025-2026/WhatsApp Image 2025-06-02 at 12.53.03 PM(1).jpeg",
@@ -126,55 +198,12 @@ export default function EventsNews() {
                 </thead>
                 <tbody>
                   {upcomingEvents.map((event, idx) => (
-                    <tr
-                      key={event.slug}
-                      className={idx % 2 === 1 ? "bg-amber-50/40" : "bg-white"}
-                    >
-                      <td className="border border-gray-200 px-4 py-3 font-semibold text-gray-700">
-                        <Link
-                          href={`/events-news/${event.slug}`}
-                          className="text-[#6b4226] hover:text-[#8a6a1f] hover:underline"
-                        >
-                          {event.title}
-                        </Link>
-                      </td>
-                      <td className="border border-gray-200 px-4 py-3 font-semibold text-gray-700 whitespace-nowrap">
-                        {event.date}
-                      </td>
-                      <td className="border border-gray-200 px-4 py-3">
-                        <div className="flex items-center gap-3">
-                          {event.registerLink && (
-                            <a
-                              href={event.registerLink}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="inline-block bg-[#c89b3c] hover:bg-[#b3872e] text-[#6b4226] font-semibold px-4 py-1.5 rounded-sm text-sm whitespace-nowrap transition-colors duration-200"
-                            >
-                              Register
-                            </a>
-                          )}
-                          {event.qrImage && (
-                            <div className="text-center shrink-0">
-                              <Image
-                                src={event.qrImage}
-                                alt={`QR code to register for ${event.title}`}
-                                width={48}
-                                height={48}
-                                className="border border-gray-200 rounded-sm"
-                              />
-                            </div>
-                          )}
-                        </div>
-                      </td>
-                      <td className="border border-gray-200 px-4 py-3 text-center">
-                        <Link
-                          href={`/events-news/${event.slug}`}
-                          className="inline-block text-sm font-semibold text-[#6b4226] hover:text-[#8a6a1f] hover:underline"
-                        >
-                          View Details &rarr;
-                        </Link>
-                      </td>
-                    </tr>
+                    <React.Fragment key={event.slug}>
+                      <UpcomingRow event={event} striped={idx % 2 === 1} />
+                      {(event.subEvents || []).map((sub) => (
+                        <UpcomingRow key={sub.slug} event={sub} isSub />
+                      ))}
+                    </React.Fragment>
                   ))}
                 </tbody>
               </table>

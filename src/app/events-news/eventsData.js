@@ -1,50 +1,60 @@
-export const featuredEvents = [
-  {
-    slug: "agri-pitchfest-3-0-category-1",
-    date: "19 December 2026",
-    title: "Agri PitchFest 3.0 – Category I: Solve the Problem",
-    images: [
-      "/events&training/Agri PitchFest 3.0 solve the problem category I.jpg.jpeg",
-    ],
-    registerLink: "https://tinyurl.com/4nsfnphe",
-    content: `
+const linkClass = "text-[#6b4226] underline";
+const extLink = (href) =>
+  `<a href="${href}" target="_blank" rel="noopener noreferrer" class="${linkClass}">${href}</a>`;
+
+const coxbitContact = `
+      <h3>Contact</h3>
+      <p>Email: coebitcoebit@tnau.ac.in<br />Website: www.coxbit.org<br />Contact: +91 9487001028; +91 8870281435; +91 7373509696</p>
+`;
+
+const agriPitchFestIntro = `
       <p>Agri PitchFest 3.0 &ndash; &ldquo;Innovate today for tomorrow&rsquo;s agriculture&rdquo; &ndash; is organized by the Centre for Plant Molecular Biology and Biotechnology, TNAU E-YUVA &amp; Centre of Excellence in Biotechnology (COXBIT), Tamil Nadu Agricultural University, Coimbatore, with support from BIRAC.</p>
-      <p>Agri PitchFest 3.0 is the third edition of an ideathon organised to foster problem-solving skills, critical thinking and innovation among students. This edition introduces two distinct categories to encourage students to approach real-world challenges from different perspectives. This edition of Agri PitchFest aims not only to improve the problem solving skills but also to identify unmet needs in specific domains or society.</p>
+      <p>Agri PitchFest 3.0 is the third edition of an ideathon organised to foster problem-solving skills, critical thinking and innovation among students. This edition introduces two distinct categories to encourage students to approach real-world challenges from different perspectives. This edition of Agri PitchFest aims not only to improve the problem-solving skills but also to identify unmet needs in specific domains or society.</p>
       <ul class="list-disc ml-6 mt-2">
         <li><strong>Category I &ndash; Solve the Problem:</strong> Developing innovative and practical solutions to pre-identified problem statements.</li>
         <li><strong>Category II &ndash; Pitch the Problem:</strong> Identifying domain-specific problems.</li>
       </ul>
       <h3>Venue</h3>
       <p>COXBIT, TNAU Campus, Coimbatore.</p>
+`;
+
+const agriPitchFestContact = `
+      <h3>Contact</h3>
+      <p>E-YUVA Centre, Department of Plant Biotechnology, CPMB&amp;B, TNAU, Coimbatore &ndash; 641003.<br />Email: uictnau@tnau.ac.in<br />Mobile: 9940972923</p>
+`;
+
+// Sub-events shown under "Industry, Entrepreneurship & Career Connect 2026".
+export const careerConnectSubEvents = [
+  {
+    slug: "agri-pitchfest-3-0-category-1",
+    date: "19 December 2026",
+    title: "Agri PitchFest 3.0 – Category I: Solve the Problem",
+    images: [
+      "/events&training/Agri Pirchfest.jpeg",
+      "/events&training/Agri PitchFest 3.0 solve the problem category I.jpg.jpeg",
+    ],
+    registerLink: "https://tinyurl.com/4nsfnphe",
+    content: `${agriPitchFestIntro}
       <h3>Category I: Solve the Problem</h3>
       <p>Open only to students of TNAU main campus, and constituent and affiliated colleges. Participants choose from 20 listed agri-innovation challenge statements and pitch their solutions.</p>
       <ul class="list-disc ml-6 mt-2">
         <li>Date: 19.12.2026</li>
         <li>Prizes: 1st &ndash; Rs. 7,000/-, 2nd &ndash; Rs. 5,000/-, 3rd &ndash; Rs. 3,000/-</li>
-        <li>Registration free of cost. Last date for registration and submission of ideas: 30.11.2026</li>
-        <li>Registration link: <a href="https://tinyurl.com/4nsfnphe" target="_blank" rel="noopener noreferrer" class="text-[#6b4226] underline">https://tinyurl.com/4nsfnphe</a></li>
+        <li>Last date for registration and submission of ideas: 06.12.2026</li>
+        <li>Registration link: ${extLink("https://tinyurl.com/4nsfnphe")}</li>
       </ul>
-      <h3>Contact</h3>
-      <p>E-YUVA Centre, Department of Plant Biotechnology, CPMB&amp;B, TNAU, Coimbatore &ndash; 641003.<br />Email: uictnau@tnau.ac.in<br />Mobile: 9940972923</p>
-    `,
+${agriPitchFestContact}`,
   },
   {
     slug: "agri-pitchfest-3-0-category-2",
     date: "18 December 2026",
     title: "Agri PitchFest 3.0 – Category II: Pitch the Problem",
     images: [
+      "/events&training/Agri Pirchfest.jpeg",
       "/events&training/Agri PitchFest 3.0 category 2 (1).jpg.jpeg",
     ],
     registerLink: "https://bit.ly/3Wq10TU",
-    content: `
-      <p>Agri PitchFest 3.0 &ndash; &ldquo;Innovate today for tomorrow&rsquo;s agriculture&rdquo; &ndash; is organized by the Centre for Plant Molecular Biology and Biotechnology, TNAU E-YUVA &amp; Centre of Excellence in Biotechnology (COXBIT), Tamil Nadu Agricultural University, Coimbatore, with support from BIRAC.</p>
-      <p>Agri PitchFest 3.0 is the third edition of an ideathon organised to foster problem-solving skills, critical thinking and innovation among students. This edition introduces two distinct categories to encourage students to approach real-world challenges from different perspectives. This edition of Agri PitchFest aims not only to improve the problem solving skills but also to identify unmet needs in specific domains or society.</p>
-      <ul class="list-disc ml-6 mt-2">
-        <li><strong>Category I &ndash; Solve the Problem:</strong> Developing innovative and practical solutions to pre-identified problem statements.</li>
-        <li><strong>Category II &ndash; Pitch the Problem:</strong> Identifying domain-specific problems.</li>
-      </ul>
-      <h3>Venue</h3>
-      <p>COXBIT, TNAU Campus, Coimbatore.</p>
+    content: `${agriPitchFestIntro}
       <h3>Category II: Pitch the Problem</h3>
       <p>Open for all &ndash; students of TNAU as well as institutions other than TNAU pursuing Arts, Science, Engineering or Technology programmes. Teams of two to three members identify a critical problem in their domain, establish its magnitude and explain why it warrants urgent attention.</p>
       <ul class="list-disc ml-6 mt-2">
@@ -52,12 +62,229 @@ export const featuredEvents = [
         <li>Team composition: 2&ndash;3 members per team</li>
         <li>Presentation: an optional 2&ndash;3 slide PowerPoint presentation</li>
         <li>Registration is free of cost. Spot registration allowed for this category.</li>
-        <li>Registration link: <a href="https://bit.ly/3Wq10TU" target="_blank" rel="noopener noreferrer" class="text-[#6b4226] underline">https://bit.ly/3Wq10TU</a></li>
+        <li>Prizes: 1st &ndash; Rs. 5,000/-, 2nd &ndash; Rs. 3,000/-, 3rd &ndash; Rs. 2,000/-</li>
+        <li>Registration link: ${extLink("https://bit.ly/3Wq10TU")}</li>
       </ul>
+${agriPitchFestContact}`,
+  },
+  {
+    slug: "mega-job-fair-2026",
+    date: "18 December 2026",
+    title: "Mega Job Fair 2026",
+    images: ["/events&training/job fair.jpeg"],
+    registerLink: "https://forms.gle/49LRik2cschrwveb8",
+    content: `
+      <p>The Centre of Excellence in Biotechnology (COXBIT), Tamil Nadu Agricultural University (TNAU), Coimbatore, presents a Mega Job Fair 2026 as part of COXBIT Industry, Entrepreneurship and Career Connect 2026.</p>
+      <h3>Who Can Attend?</h3>
+      <p>Final-year students, graduates, postgraduates, alumni and fresh job seekers from Agriculture, Biotechnology, Horticulture, Food Technology, Arts, Science and allied disciplines.</p>
+      <h3>What to Expect?</h3>
+      <ul class="list-disc ml-6 mt-2">
+        <li>On-the-spot interviews</li>
+        <li>Direct interaction with recruiters</li>
+        <li>Opportunities across multiple sectors</li>
+        <li>5,000+ job openings from participating companies and organisations</li>
+      </ul>
+      <h3>Documents to Bring</h3>
+      <ul class="list-disc ml-6 mt-2">
+        <li>3&ndash;4 printed copies of your updated CV</li>
+        <li>Government ID and college ID</li>
+        <li>Passport-size photographs</li>
+        <li>Mark sheets and certificates (originals plus copies)</li>
+      </ul>
+      <p><strong>Note:</strong> Do not hand over the original copies of your certificates or documents.</p>
+      <h3>Date &amp; Venue</h3>
+      <p>18 December 2026 (Friday)<br />COXBIT, Tamil Nadu Agricultural University, Coimbatore &ndash; 641 003.</p>
+      <h3>How to Participate?</h3>
+      <ul class="list-disc ml-6 mt-2">
+        <li>Scan the QR code and register.</li>
+        <li>Update your CV and research participating companies.</li>
+        <li>Attend the Job Fair at COXBIT with the required documents.</li>
+      </ul>
+      <h3>Registration</h3>
+      <p>Job fair registration: ${extLink("https://forms.gle/49LRik2cschrwveb8")}</p>
       <h3>Contact</h3>
-      <p>E-YUVA Centre, Department of Plant Biotechnology, CPMB&amp;B, TNAU, Coimbatore &ndash; 641003.<br />Email: uictnau@tnau.ac.in<br />Mobile: 9940972923</p>
+      <p>Email: coebiotech@tnau.ac.in<br />Website: www.coxbit.org</p>
     `,
   },
+  {
+    slug: "book-your-stall-career-connect-2026",
+    date: "18–19 December 2026",
+    title: "Book Your Stall – Industry & Technology Exhibition",
+    images: ["/events&training/book your stall.jpeg"],
+    registerLink: "https://forms.gle/iEyUUJacnUumvBxn6",
+    content: `
+      <p>COXBIT invites you to actively participate in the COXBIT Industry, Entrepreneurship and Career Connect 2026 and showcase your innovative products, technologies, prototypes, startups, and entrepreneurial initiatives.</p>
+      <h3>What&rsquo;s in Connect?</h3>
+      <ul class="list-disc ml-6 mt-2">
+        <li>Agri-Food Industry Meet</li>
+        <li>Artificial Intelligence Industry Meet</li>
+        <li>Horticultural Industry Meet</li>
+        <li>Job Fair &amp; Entrepreneurship Meet</li>
+        <li>TNAU Alumni Connect</li>
+        <li>Startup pitching (Agri PitchFest)</li>
+        <li>Industry &amp; Technology Exhibition</li>
+        <li>COXBIT Incubation Showcase</li>
+      </ul>
+      <h3>Why Participate?</h3>
+      <ul class="list-disc ml-6 mt-2">
+        <li>Showcase your products and innovations</li>
+        <li>Connect with industries, investors and entrepreneurs</li>
+        <li>Explore business collaborations and partnerships</li>
+        <li>Identify potential customers and market opportunities</li>
+        <li>Enhance your startup&rsquo;s visibility and growth</li>
+      </ul>
+      <h3>Date &amp; Venue</h3>
+      <p>18&ndash;19 December 2026<br />Centre of Excellence in Biotechnology (COXBIT), TNAU, Coimbatore.</p>
+      <h3>Stall Booking (only 40 stalls)</h3>
+      <ul class="list-disc ml-6 mt-2">
+        <li>Rs. 10,000/- for 2 days (10 &times; 10 size)</li>
+        <li>Rs. 15,000/- (Prime Location, 2 days)</li>
+        <li>Rs. 15,000/- (Sales Counter, 2 days)</li>
+        <li>Stall registration link: ${extLink("https://forms.gle/iEyUUJacnUumvBxn6")}</li>
+      </ul>
+      <h3>Visitor Registration</h3>
+      <p>${extLink("https://forms.gle/3vxd7wfAhW3ayn1f7")}</p>
+      <h3>Contact</h3>
+      <p>The Director<br />Centre of Excellence in Biotechnology (COXBIT)<br />Tamil Nadu Agricultural University<br />Coimbatore &ndash; 641 003<br />Email: coebitcoebit@tnau.ac.in<br />Website: www.coxbit.org<br />Contact: +91 9487001028; +91 8870281435; +91 7373509696</p>
+    `,
+  },
+  {
+    slug: "tnrise-bootcamp-women-entrepreneurs",
+    date: "19 December 2026",
+    title: "TNRise Bootcamp for Women Entrepreneurs",
+    images: ["/events&training/TNRise bootcamp.jpeg"],
+    registerLink: "https://forms.gle/v6dLMxs6iHsWceFa7",
+    content: `
+      <p>Are you a woman entrepreneur with a business idea, a registered business, or a product in the development stage? This opportunity is for you!</p>
+      <p>The TNRise Bootcamp for Women Entrepreneurs brings together aspiring and established women entrepreneurs from across Tamil Nadu on a common platform to Learn, Connect and Grow.</p>
+      <h3>Join Us to Experience</h3>
+      <ul class="list-disc ml-6 mt-2">
+        <li>Expert Mentorship</li>
+        <li>Networking Opportunities</li>
+        <li>Investor Connect</li>
+        <li>Registration Support</li>
+        <li>Entrepreneurial Exposure</li>
+      </ul>
+      <p>Whether you are developing a new product or growing an existing business, this bootcamp provides an opportunity to strengthen your entrepreneurial journey.</p>
+      <h3>Date &amp; Venue</h3>
+      <p>19 December 2026 (Saturday)<br />Centre of Excellence in Biotechnology (COXBIT), Tamil Nadu Agricultural University, Coimbatore &ndash; 641 003.</p>
+      <h3>Registration</h3>
+      <p>Register now: ${extLink("https://forms.gle/v6dLMxs6iHsWceFa7")}</p>
+      <h3>Contact</h3>
+      <p>Email: coebiotech@tnau.ac.in<br />Website: www.coxbit.org</p>
+      <p><em>Your Enterprise. Your Rise.</em></p>
+    `,
+  },
+  {
+    slug: "tn-skill-development-registration",
+    date: "18–19 December 2026",
+    title: "TN Skill Development – Course Registration",
+    images: ["/events&training/TN Skill development.jpeg"],
+    content: `
+      <p>TN Skill Development offers industry-relevant short-term courses designed to equip unemployed youth with practical skills and industry-recognised certification.</p>
+      <h3>Who Can Register?</h3>
+      <p>Unemployed youth aged 18&ndash;35 who have completed ITI, Diploma or Graduation.</p>
+      <h3>What Do You Get?</h3>
+      <ul class="list-disc ml-6 mt-2">
+        <li>Industry-relevant short-term courses</li>
+        <li>Training centres across every district</li>
+        <li>Joint certification by the Training Partner and TNSDC</li>
+        <li>Placement support from the Training Partner</li>
+        <li>Opportunity to receive a skill voucher worth up to &#8377;12,000 for eligible candidates</li>
+      </ul>
+      <h3>How to Register?</h3>
+      <ul class="list-disc ml-6 mt-2">
+        <li>Visit the TN Skill Desk at IECC.</li>
+        <li>Bring your Aadhaar number, qualification details and mobile phone.</li>
+        <li>Choose your preferred course and register for up to three courses.</li>
+      </ul>
+      <h3>Registration Dates &amp; Venue</h3>
+      <p>18&ndash;19 December 2026<br />COXBIT, TNAU Campus, Coimbatore.</p>
+${coxbitContact}
+      <p><em>Your Skills. Your Future. Your Success!</em></p>
+    `,
+  },
+  {
+    slug: "siddha-venture-connect",
+    date: "18 December 2026",
+    title: "Siddha Venture Connect",
+    images: ["/events&training/siddha venture connect.jpeg"],
+    registerLink: "https://forms.gle/LgjY3i2QjQex5Rdv6",
+    content: `
+      <p>COXBIT Siddha Venture Connect, in association with VEBETOS World Wide, brings together Siddha practitioners, entrepreneurs, startups, MSMEs and aspiring innovators to explore business opportunities in the Siddha, herbal and wellness sectors.</p>
+      <p>Whether you are looking to explore a new business avenue, showcase your product, connect with industry stakeholders or gain entrepreneurial insights, this platform is designed to encourage collaboration and growth.</p>
+      <h3>Highlights</h3>
+      <ul class="list-disc ml-6 mt-2">
+        <li>Explore Siddha-based business opportunities</li>
+        <li>Connect with practitioners and industry stakeholders</li>
+        <li>Discover entrepreneurship and startup avenues</li>
+        <li>Showcase herbal and wellness products</li>
+        <li>Engage in networking and entrepreneur interactions</li>
+      </ul>
+      <h3>Open To</h3>
+      <p>Siddha practitioners, clinic owners, startups, MSMEs, aspiring entrepreneurs, students and researchers.</p>
+      <h3>Date &amp; Venue</h3>
+      <p>18 December 2026<br />COXBIT, TNAU Campus, Coimbatore.</p>
+      <h3>Registration</h3>
+      <p>Register now: ${extLink("https://forms.gle/LgjY3i2QjQex5Rdv6")}</p>
+${coxbitContact}`,
+  },
+  {
+    slug: "coxbit-venture-connect",
+    date: "19 December 2026",
+    title: "COXBIT Venture Connect",
+    images: ["/events&training/coxbit venture connect.jpeg"],
+    registerLink: "https://forms.gle/DKsapMbekbeyZs6E6",
+    content: `
+      <p>Have an innovative idea, a promising product, or a startup ready to scale? This is your opportunity to connect with the right ecosystem!</p>
+      <p>COXBIT Venture Connect, in association with Marabanu Venture Studio, invites startups and innovators to pitch their products, explore funding opportunities, connect with mentors, and access incubation support.</p>
+      <p>Whether you are raising funds, seeking expert mentorship, or looking to strengthen your startup journey, this platform is designed to help you take your next step.</p>
+      <h3>Highlights</h3>
+      <ul class="list-disc ml-6 mt-2">
+        <li>Pitch your product or innovation</li>
+        <li>Explore funding and investment opportunities</li>
+        <li>Connect with mentors and industry experts</li>
+        <li>Access incubation and startup support</li>
+      </ul>
+      <h3>Open To</h3>
+      <p>Startups across Agritech, Biotech, Deeptech, Healthtech, Robotics, SaaS and other emerging technologies.</p>
+      <h3>Date &amp; Venue</h3>
+      <p>19 December 2026<br />COXBIT, Tamil Nadu Agricultural University (TNAU), Coimbatore.</p>
+      <h3>Registration</h3>
+      <p>Register now: ${extLink("https://forms.gle/DKsapMbekbeyZs6E6")}</p>
+    `,
+  },
+  {
+    slug: "kids-women-cooking-drawing-competitions",
+    date: "18–19 December 2026",
+    title: "Cooking & Drawing Competitions for School Kids & Women Entrepreneurs",
+    images: ["/events&training/cooking and drawing competition.jpeg"],
+    registerLink:
+      "https://docs.google.com/forms/d/e/1FAIpQLSf8KFQ5GW2WmUtGIuiKJf3GjtCPem7avQV00V3rbf5HKmMgEQ/viewform",
+    content: `
+      <p>As part of the COXBIT Industry, Entrepreneurship &amp; Career Connect 2026 expo, COXBIT is hosting exciting competitions for School Kids &amp; Women Entrepreneurs. <strong>Entry is free!</strong></p>
+      <p><strong>Venue:</strong> COXBIT, TNAU Campus, Coimbatore</p>
+      <h3>Day 1: Friday, 18 December 2026</h3>
+      <ul class="list-disc ml-6 mt-2">
+        <li><strong>Women Entrepreneurs Cooking Competition (Fireless Cooking)</strong> &ndash; 11:30 AM (Reporting: 10:45 AM). Categories: Traditional, Millet-Based, Healthy &amp; Nutritious, or Innovative Food Products.</li>
+        <li><strong>Kids Drawing Competition (Ages 8&ndash;13)</strong> &ndash; Theme: &ldquo;My Green and Healthy Future&rdquo;. 2:30 PM (Reporting: 2:00 PM).</li>
+      </ul>
+      <h3>Day 2: Saturday, 19 December 2026</h3>
+      <ul class="list-disc ml-6 mt-2">
+        <li><strong>Junior Caf&eacute; / Food Stall Pitch &ndash; Cooking Competition</strong> &ndash; Ages 9&ndash;11 (Junior) &amp; 12&ndash;15 (Senior). 10:30 AM (Reporting: 10:00 AM). Pitch 3 healthy dishes as your own mini food brand!</li>
+        <li><strong>Kids Drawing Competition (Ages 8&ndash;14)</strong> &ndash; Theme: &ldquo;Golden 90s: Childhood Before Smartphones&rdquo;. 1:30 PM (Reporting: 1:00 PM).</li>
+      </ul>
+      <h3>Prizes</h3>
+      <p>Exciting prizes for winners &amp; certificates for participants!</p>
+      <p><strong>Note:</strong> Participants must bring their own drawing/cooking materials.</p>
+      <h3>Registration (Free)</h3>
+      <p>Register online: <a href="https://docs.google.com/forms/d/e/1FAIpQLSf8KFQ5GW2WmUtGIuiKJf3GjtCPem7avQV00V3rbf5HKmMgEQ/viewform" target="_blank" rel="noopener noreferrer" class="${linkClass}">Registration Form</a></p>
+      <p>Phone: +91 82706 76271 | 63834 79996</p>
+    `,
+  },
+];
+
+export const featuredEvents = [
   {
     slug: "metabolomics-to-drug-discovery-workshop",
     date: "10–12 December 2026",
@@ -115,6 +342,7 @@ export const featuredEvents = [
     ],
     registerLink: "https://tinyurl.com/4c72muy4",
     qrImage: "/events&training/upcomig_event_QR.jpeg",
+    subEvents: careerConnectSubEvents,
     content: `
       <p>The Industry, Entrepreneurship &amp; Career Connect 2026 is an industry&ndash;academia convergence platform organized by the Centre of Excellence in Biotechnology (COXBIT), Tamil Nadu Agricultural University (TNAU), Coimbatore, on 18&ndash;19 December 2026.</p>
       <p>The event brings together students, researchers, industries, MSMEs, startups, entrepreneurs, investors and alumni to explore opportunities for career development, entrepreneurship, technology transfer, industry collaboration and commercialization.</p>

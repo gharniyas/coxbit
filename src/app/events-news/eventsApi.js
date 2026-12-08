@@ -28,12 +28,26 @@ function formatDate(date, endDate) {
   return `${startLabel} - ${endLabel}`;
 }
 
+const staticSubEventsBySlug = new Map(
+  staticFeaturedEvents
+    .filter((event) => event.subEvents?.length)
+    .map((event) => [event.slug, event.subEvents])
+);
+
 export function normalizeEvent(event) {
   const images = event.images?.length ? event.images : event.image ? [event.image] : [];
+  const subEvents = event.subEvents?.length
+    ? event.subEvents
+    : staticSubEventsBySlug.get(event.slug) || [];
 
   return {
     ...event,
-    date: event.dateLabel || formatDate(event.date, event.endDate),
+    subEvents: subEvents.map(normalizeEvent),
+    date:
+      event.dateLabel ||
+      (/^\d{4}-\d{2}-\d{2}/.test(event.date || "")
+        ? formatDate(event.date, event.endDate)
+        : event.date || ""),
     images,
     content:
       event.content ||
@@ -69,5 +83,7 @@ export async function getEventsContent() {
 
 export async function getEventBySlugFromApi(slug) {
   const data = await getEventsContent();
-  return [...data.upcoming, ...data.events].find((event) => event.slug === slug);
+  const all = [...data.upcoming, ...data.events].map(normalizeEvent);
+  const flattened = all.flatMap((event) => [event, ...(event.subEvents || [])]);
+  return flattened.find((event) => event.slug === slug);
 }
