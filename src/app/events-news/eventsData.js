@@ -1,4 +1,4 @@
-const linkClass = "text-[#6b4226] underline";
+const linkClass = "text-[#6b4226] underline wrap-anywhere";
 const extLink = (href) =>
   `<a href="${href}" target="_blank" rel="noopener noreferrer" class="${linkClass}">${href}</a>`;
 
@@ -255,30 +255,103 @@ ${coxbitContact}`,
     `,
   },
   {
-    slug: "kids-women-cooking-drawing-competitions",
-    date: "18–19 December 2026",
-    title: "Cooking & Drawing Competitions for School Kids & Women Entrepreneurs",
-    images: ["/events&training/cooking and drawing competition.jpeg"],
+    slug: "women-entrepreneurs-cooking-competition",
+    date: "18 December 2026",
+    title: "COXBIT – Women Entrepreneurs Cooking Competition 2026",
+    images: ["/events&training/Women Entrepreneurs Cooking Competition.jpeg"],
     registerLink:
-      "https://docs.google.com/forms/d/e/1FAIpQLSf8KFQ5GW2WmUtGIuiKJf3GjtCPem7avQV00V3rbf5HKmMgEQ/viewform",
+      "https://docs.google.com/forms/d/e/1FAIpQLSe7RrsoRiAPEXF7H3sBff0uDnnVNxYwULDBlprQ4g5sdiBeKw/viewform",
     content: `
-      <p>As part of the COXBIT Industry, Entrepreneurship &amp; Career Connect 2026 expo, COXBIT is hosting exciting competitions for School Kids &amp; Women Entrepreneurs. <strong>Entry is free!</strong></p>
-      <p><strong>Venue:</strong> COXBIT, TNAU Campus, Coimbatore</p>
-      <h3>Day 1: Friday, 18 December 2026</h3>
+      <p>The Biotech Council for Establishment of Centre of Excellence in Biotechnology (COXBIT), under its Industry, Entrepreneurship &amp; Career Connect 2026 initiative, jointly with Kaappi 2.0, presents an exciting Women Entrepreneurs Cooking Competition. Showcase your culinary creativity, cooking talents and entrepreneurial spirit &ndash; Cook &bull; Create &bull; Compete!</p>
+      <h3>Categories (choose any one)</h3>
       <ul class="list-disc ml-6 mt-2">
-        <li><strong>Women Entrepreneurs Cooking Competition (Fireless Cooking)</strong> &ndash; 11:30 AM (Reporting: 10:45 AM). Categories: Traditional, Millet-Based, Healthy &amp; Nutritious, or Innovative Food Products.</li>
-        <li><strong>Kids Drawing Competition (Ages 8&ndash;13)</strong> &ndash; Theme: &ldquo;My Green and Healthy Future&rdquo;. 2:30 PM (Reporting: 2:00 PM).</li>
+        <li>Traditional Food</li>
+        <li>Millet-Based Recipes</li>
+        <li>Healthy &amp; Nutritious Food</li>
+        <li>Innovative Food Products</li>
       </ul>
-      <h3>Day 2: Saturday, 19 December 2026</h3>
-      <ul class="list-disc ml-6 mt-2">
-        <li><strong>Junior Caf&eacute; / Food Stall Pitch &ndash; Cooking Competition</strong> &ndash; Ages 9&ndash;11 (Junior) &amp; 12&ndash;15 (Senior). 10:30 AM (Reporting: 10:00 AM). Pitch 3 healthy dishes as your own mini food brand!</li>
-        <li><strong>Kids Drawing Competition (Ages 8&ndash;14)</strong> &ndash; Theme: &ldquo;Golden 90s: Childhood Before Smartphones&rdquo;. 1:30 PM (Reporting: 1:00 PM).</li>
-      </ul>
+      <p><strong>Special Highlight:</strong> Fireless Cooking &ndash; prepare delicious dishes without fire!</p>
+      <h3>Awards</h3>
+      <p>Best Chef | Most Innovative Recipe | Best Presentation</p>
+      <h3>Date, Time &amp; Venue</h3>
+      <p>18 December 2026<br />Reporting Time: 10:45 AM | Competition Starts: 11:30 AM<br />COXBIT, TNAU Campus, Coimbatore.</p>
+      <h3>Registration</h3>
+      <p>Register now: ${extLink("https://docs.google.com/forms/d/e/1FAIpQLSe7RrsoRiAPEXF7H3sBff0uDnnVNxYwULDBlprQ4g5sdiBeKw/viewform")}</p>
+      <p>Phone: 63834 79996 | +91 82706 76271</p>
+    `,
+  },
+  {
+    slug: "little-masters-drawing-competition-green-healthy-future",
+    date: "18 December 2026",
+    title: "COXBIT Little Masters – Drawing Competition: My Green and Healthy Future",
+    images: ["/events&training/Drawing Competition on  My Green and Healthy Future.jpeg"],
+    registerLink:
+      "https://docs.google.com/forms/d/e/1FAIpQLSdnDa3WxJd2qC5fJYvyfP_aDrQ_HXUoiIlaUjjhQsP6QSJ-_w/viewform",
+    content: `
+      <p>COXBIT, jointly with Nithilam Tech, under its Industry, Entrepreneurship &amp; Career Connect 2026 initiative, presents an exciting Drawing Competition for young artists. Draw your dream world &ndash; <em>My Green and Healthy Future</em>!</p>
+      <h3>Age Group</h3>
+      <p>8 to 13 Years</p>
       <h3>Prizes</h3>
-      <p>Exciting prizes for winners &amp; certificates for participants!</p>
-      <p><strong>Note:</strong> Participants must bring their own drawing/cooking materials.</p>
-      <h3>Registration (Free)</h3>
-      <p>Register online: <a href="https://docs.google.com/forms/d/e/1FAIpQLSf8KFQ5GW2WmUtGIuiKJf3GjtCPem7avQV00V3rbf5HKmMgEQ/viewform" target="_blank" rel="noopener noreferrer" class="${linkClass}">Registration Form</a></p>
+      <p>The best 3 art works will be awarded with exciting prizes!</p>
+      <p><strong>Materials:</strong> Participants must bring their own drawing materials.</p>
+      <h3>Date, Time &amp; Venue</h3>
+      <p>18 December 2026<br />Reporting Time: 2:00 PM | Competition Starts: 2:30 PM<br />COXBIT, TNAU Campus, Coimbatore.</p>
+      <h3>Registration</h3>
+      <p>Register now: ${extLink("https://docs.google.com/forms/d/e/1FAIpQLSdnDa3WxJd2qC5fJYvyfP_aDrQ_HXUoiIlaUjjhQsP6QSJ-_w/viewform")}</p>
+      <p>Phone: +91 82706 76271 | 63834 79996</p>
+    `,
+  },
+  {
+    slug: "junior-cafe-food-stall-pitch-cooking-competition",
+    date: "19 December 2026",
+    title: "COXBIT – Junior Café / Food Stall Pitch – Cooking Competition",
+    images: ["/events&training/junior cafe food stall pitch cooking competition.jpeg"],
+    registerLink:
+      "https://docs.google.com/forms/d/e/1FAIpQLScRB_G3X20j9wjfmSkDX9AlGbb_uXGlG1Sm5dZDYbW5baZnCg/viewform",
+    content: `
+      <p>A COXBIT initiative under Industry, Entrepreneurship &amp; Career Connect 2026, jointly with SSD Tracetech and co-presented by Leaders Desk. Cook &bull; Present &bull; Inspire!</p>
+      <h3>Event Highlights</h3>
+      <ul class="list-disc ml-6 mt-2">
+        <li><strong>Junior Caf&eacute; / Food Stall Pitch</strong> &ndash; prepare a healthy snack or juice and present it like your own mini food brand.</li>
+        <li><strong>Menu &amp; Pricing Challenge</strong> &ndash; show your dish with a menu chart: dish name, cost price, selling price &amp; health benefits.</li>
+        <li><strong>Best Out of Healthy Ingredients</strong> &ndash; using 4 to 5 basic healthy ingredients, create the most creative and tasty dish.</li>
+      </ul>
+      <h3>Competition Details</h3>
+      <ul class="list-disc ml-6 mt-2">
+        <li>Preparation Time: 1 Hour</li>
+        <li>Presentation Time: 15 Minutes</li>
+        <li>No. of Dishes: 3 Healthy Dishes</li>
+      </ul>
+      <h3>Age Categories</h3>
+      <p>Junior Category: 9 to 11 Years | Senior Category: 12 to 15 Years</p>
+      <p><strong>What to bring:</strong> All ingredients, vessels and cooking materials should be brought by the participants. All participants will receive a Participation Certificate!</p>
+      <h3>Date, Time &amp; Venue</h3>
+      <p>19 December 2026<br />Reporting Time: 10:00 AM | Start Time: 10:30 AM<br />COXBIT, TNAU Campus, Coimbatore.</p>
+      <h3>Registration</h3>
+      <p>Register now: ${extLink("https://docs.google.com/forms/d/e/1FAIpQLScRB_G3X20j9wjfmSkDX9AlGbb_uXGlG1Sm5dZDYbW5baZnCg/viewform")}</p>
+      <p>Phone: 63834 79996 | 82706 76271</p>
+    `,
+  },
+  {
+    slug: "young-creators-drawing-competition-golden-90s",
+    date: "19 December 2026",
+    title: "COXBIT Young Creators & Little Masters – Drawing Competition: Golden 90s",
+    images: ["/events&training/young creators drawing competition golden 90s.jpeg"],
+    registerLink:
+      "https://docs.google.com/forms/d/e/1FAIpQLSf8KFQ5GW2WmUtGIuiKJf3GjtCPem7avQV00V3rbf5HKmMgEQ/viewform?pli=1",
+    content: `
+      <p>COXBIT Industry, Entrepreneurship &amp; Career Connect 2026 &ndash; jointly organized by COXBIT, Coimbatore.ai and Bublbox E-Retail Private Limited. Let&rsquo;s colour the 90s back to life!</p>
+      <h3>Theme</h3>
+      <p>Golden 90s: Childhood Before Smartphones (Life Without Screens: The 90s Era)</p>
+      <h3>Age Group</h3>
+      <p>8 to 14 Years</p>
+      <h3>Prizes</h3>
+      <p>Prizes for the Top 3 Most Innovative Ideas | Certificates for All Participants</p>
+      <p><strong>Note:</strong> Participants must bring their own drawing &amp; colouring materials.</p>
+      <h3>Date, Time &amp; Venue</h3>
+      <p>Saturday, 19 December 2026<br />Reporting Time: 1:00 PM | Competition Starts: 1:30 PM<br />COXBIT, TNAU Campus, Coimbatore.</p>
+      <h3>Registration</h3>
+      <p>Register now: ${extLink("https://docs.google.com/forms/d/e/1FAIpQLSf8KFQ5GW2WmUtGIuiKJf3GjtCPem7avQV00V3rbf5HKmMgEQ/viewform?pli=1")}</p>
       <p>Phone: +91 82706 76271 | 63834 79996</p>
     `,
   },
